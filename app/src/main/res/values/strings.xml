@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دستیار اندرویدی</string>
+    <string name="accessibility_service_name">سرویس دسترس‌پذیری دستیار</string>
+    <string name="accessibility_desc">این سرویس فقط پس از فعال‌سازی دستی توسط شما، برای قابلیت‌های کمکی دستیار به ساختار پنجره فعال دسترسی پیدا می‌کند. محتوای پنجره‌ها در این نسخه ذخیره یا ارسال نمی‌شود.</string>
+</resources>
